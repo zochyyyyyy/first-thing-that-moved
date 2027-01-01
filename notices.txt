@@ -1,0 +1,36 @@
+The First Thing That Moved - sources and licences
+
+STORY
+A new story after Hans Christian Andersen, "The Ugly Duckling" (Den grimme aelling, 1843). Public domain.
+
+SHAPES
+Boot, pumpkin, alarm clock, duckling, body and head of the mother: models created with Meshy, each from one picture.
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changed by us: thinned, two of them smoothed, the duckling divided at the neck, all coloured by code.
+Made by code, not by Meshy: egg, lenses, legs, the duckling's feet, wheels, necks, photograph, farmyard, sky, colours, movement, sound.
+
+PROGRAM
+three.js 0.188.0
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+The few lines that load the parts of the page come from Vite (https://vite.dev), under the same MIT License: Copyright (c) 2019-present, VoidZero Inc. and Vite contributors.
